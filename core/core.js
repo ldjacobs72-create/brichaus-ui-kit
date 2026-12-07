@@ -13,7 +13,9 @@
   }
 
   /* ---------------------------------------------------------------------
-   * Design tokens
+   * Design tokens. Mirrors brichaus-brand-spec v2.2 (§2 palette and ui-kit
+   * exception, §3 fonts). The master is brichaus-brand-spec.md in the
+   * Brichaus Brand Center; where these differ, the master wins.
    * Exposed as CSS custom properties on :root so both the kit's own
    * component stylesheets and the host page's CSS can read/override them.
    * To override per project, add a <style> block AFTER core.js's <script>
@@ -22,7 +24,7 @@
   var DEFAULT_TOKENS = {
     '--bui-font-family': "'Karla', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif",
 
-    /* Gold (#B6915E, brand v1.0) — conversion-moment CTAs ("Generate My Report", "Schedule Consultation"). */
+    /* Gold (#B6915E) — conversion-moment CTAs ("Generate My Report", "Schedule a Conversation"). */
     '--bui-color-accent': '#B6915E',
     '--bui-color-accent-hover': '#A07E4F',
     '--bui-color-accent-contrast': '#1B2B44',
@@ -30,14 +32,14 @@
     '--bui-color-accent-bg-border': '#E7E4E1',
     '--bui-color-accent-light': '#E0A94A',
 
-    /* Navy (#1B2B44, brand v1.0) — forward-navigation default (step headers, "Continue" buttons),
+    /* Navy (#1B2B44) — forward-navigation default (step headers, "Continue" buttons),
      * distinct from the Gold conversion accent above. */
     '--bui-color-slate': '#1B2B44',
     '--bui-color-slate-hover': '#13203A',
     '--bui-color-slate-light': '#24364F',
     '--bui-color-slate-contrast': '#FFFFFF',
 
-    /* Navy dark surface (brand v1.0). */
+    /* Navy dark surface. */
     '--bui-color-surface-dark': '#1B2B44',
     '--bui-color-surface-dark-hover': '#13203A',
 

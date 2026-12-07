@@ -188,32 +188,11 @@ transitions, the font stack, all of it.
 
 ## Design tokens (current defaults)
 
-Superseded by a fuller reference document (a "GHL Form Kit" style guide
-for a Property Intelligence Report funnel) partway through this kit's
-build. Tokens below reflect that second pass — the palette and shadow
-tint changed; the font and the charcoal text/dark-surface color were
-kept from the original brand pass rather than replaced.
-
-| Token | Value | Notes |
-|---|---|---|
-| `--bui-font-family` | Montserrat, system fallback stack | Kept from the original brand pass — the reference doc's Source Serif 4 / Libre Franklin pairing was not adopted |
-| `--bui-color-accent` | `#C08A2E` (Gold) | Conversion-moment CTAs only ("Generate My Report," "Schedule Consultation") |
-| `--bui-color-accent-light` | `#E0A94A` | Gradient endpoint paired with accent (header progress bar, hero glow) |
-| `--bui-color-accent-bg` / `-bg-border` | `#F4EAE6` / `#E4D3CB` | Blush tint — tinted card callouts, selected choice-card background |
-| `--bui-color-slate` | `#4A5A72` | Forward-navigation default ("Continue" buttons, step-header bars) — distinct from the Gold conversion accent |
-| `--bui-color-slate-light` | `#6E8299` | Gradient endpoint paired with slate (continuous progress tracks) |
-| `--bui-color-surface-dark` | `#211E1C` | Warm charcoal — kept from the original brand pass, still the text color |
-| `--bui-color-bg` | `#F4F5F7` | Neutral off-white, updated to the reference doc's exact "Surface" value |
-| `--bui-color-danger` | `#9C3F2C` (Brick) | Was the kit's original accent; demoted to the error/high-intensity semantic color — this is an intentional swap, not a mistake |
-| `--bui-color-warning` | `#B5631E` (Amber-derived) | Mid-tier/moderate-intensity states |
-| `--bui-color-success` / `-info` | see `core.js` | Unchanged / aligned to slate |
-| `--bui-radius-lg` | `14px` | Bumped up from `8px` to match the doc's card corner radius |
-| `--bui-radius-pill` | `999px` | New — pill badges, segmented progress |
-
-Full list, including spacing/font-size/shadow/transition scales, is in
-`core/core.js` under `DEFAULT_TOKENS`. If a real brichausgroup.com
-stylesheet ever surfaces, reconcile against that rather than either of
-these two passes.
+The token values live in one place: `core/core.js`, `DEFAULT_TOKENS`. They
+mirror the master brand standard, `brichaus-brand-spec.md` in the Brichaus
+Brand Center (§2 palette and ui-kit exception, §3 fonts). This README does not
+repeat the values. When the master's version changes, check `core.js` and
+`app/site-shell/shell.css` against it and update their version stamps.
 
 ## Component reference
 
