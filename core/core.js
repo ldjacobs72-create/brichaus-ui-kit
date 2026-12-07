@@ -13,7 +13,7 @@
   }
 
   /* ---------------------------------------------------------------------
-   * Design tokens. Mirrors brichaus-brand-spec v2.2 (§2 palette and ui-kit
+   * Design tokens. Mirrors brichaus-brand-spec v2.4 (§2 palette and ui-kit
    * exception, §3 fonts). The master is brichaus-brand-spec.md in the
    * Brichaus Brand Center; where these differ, the master wins.
    * Exposed as CSS custom properties on :root so both the kit's own

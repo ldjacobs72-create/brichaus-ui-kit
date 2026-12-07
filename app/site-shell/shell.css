@@ -6,7 +6,7 @@
    HOA module (.bh-hoa) are not affected.
    ===================================================================== */
 .bh-shell,.bh-page{
-  /* Mirrors brichaus-brand-spec v2.2 (master: Brichaus Brand Center; the master wins).
+  /* Mirrors brichaus-brand-spec v2.4 (master: Brichaus Brand Center; the master wins).
      Brand: navy + gold, Cormorant + Karla (Nov 2026). Gold text only on navy.
      --charcoal = ink (text on light). --rust is kept as a name for "accent on
      light backgrounds" and now resolves to navy; no rust outside the logo. */
