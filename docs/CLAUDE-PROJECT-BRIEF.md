@@ -42,7 +42,9 @@ Output format:
 - Copy: give 2 options per headline or subject line, then the full body.
 - Always end with a short "Build checklist": what to create in GHL, in order,
   and how to test it safely (§7).
-Write in the Brichaus voice (§5).
+Write in the Brichaus voice: read the master brand standard,
+brichaus-brand-spec.md in the Brichaus Brand Center, before any copy. It
+overrides anything in this file. If it can't be read, stop and ask LJ.
 ```
 
 ---
@@ -156,17 +158,15 @@ settings, not workflows.
 
 ## 5. Brand voice and visual identity
 
-**Voice:** plain, direct, and confident. It sounds like an operator, not a
-salesperson. Short sentences. It explains *why* ("This helps us understand what
-it may take to reach the gross potential rent for your property."). It's
-honest when something fails ("That doesn't match what we have on file — please
-try again."). It offers a human next step ("Questions about this proposal?
-We're happy to walk through it with you.").
+**Source:** the master brand standard, `brichaus-brand-spec.md` in the Brichaus
+Brand Center (SharePoint: BrandCenter > Documents > Brand Standards). Read it
+before writing any copy or choosing any colour or font. It governs voice
+(company voice, no "I"), names, the CTA "Schedule a Conversation", proof facts,
+palette, fonts and content rules. This brief holds no copy of those rules; if
+anything here differs from the master, the master wins.
 
-**Do:** use owner language (income, gross potential rent, turnover,
-maintenance, compliance); give specific next steps; offer a call.
-**Don't:** hype, exclamation-heavy copy, "revolutionary/AI-powered" claims,
-pressure tactics, or promises about returns.
+UI colour and font tokens live in `core/core.js` (`DEFAULT_TOKENS`), which
+mirrors the master's §2 and §3.
 
 **Terms to use exactly:**
 - Report categories: **Tenant Friction, Turnover Pressure, Maintenance Burden,
@@ -174,18 +174,6 @@ pressure tactics, or promises about returns.
 - Intensity bands: **Very Low, Low, Normal, Elevated, High, Severe**
 - Driver levels: **Minimal, Standard, Active, Intense**
 - Property types: **Single Family, Multifamily**
-
-**Visual tokens** (for GHL funnel builder colors and fonts):
-- Font: **Montserrat**
-- Accent (buttons, highlights): `#C08A2E` (hover `#A6752A`)
-- Slate (secondary): `#4A5A72`
-- Dark surface / body text: `#211E1C`
-- Page background: `#F4F5F7`; cards `#FFFFFF`; borders `#E3E6EB`
-- Muted text: `#6B7480`
-- Success `#33623A` · Warning `#B5631E` · Danger `#9C3F2C`
-
-**TODO (owner):** add 3–5 real sent emails or call snippets you consider
-"perfectly on-brand," and anything you never want said.
 
 ---
 
