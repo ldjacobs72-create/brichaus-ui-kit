@@ -1,6 +1,10 @@
 /* hoa.brichaus.com styles. Loads after ../site-shell/shell.css.
    .bh-* rules adjust the shared header and footer; .hs rules style page bodies.
    Tokens mirror brichaus-brand-spec v2.23; the master spec wins. */
+/* GHL wrappers: these pages set their own spacing, so clear the builder defaults */
+.c-section:has(.hs,.bh-shell),.c-section:has(.hs,.bh-shell) :is(.c-row,.c-column,.c-custom-code){padding:0!important;margin:0!important}
+.c-section:has(.bh-shell){background:#1B2B44!important}
+.c-section:has(.bh-header){position:relative;z-index:1000}
 .bh-header .bar{height:154px}
 .bh-logo.stack{display:block;width:120px;height:133px;min-height:0;overflow:hidden;position:relative;flex:none}
 .bh-logo.stack img{position:absolute;width:182.3px;height:182.3px;max-width:none;left:-31px;top:-22.1px}
