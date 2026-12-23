@@ -63,7 +63,7 @@
 .hs .hero .bg img,.hs .hero .bg video{width:100%;height:100%;object-fit:cover;object-position:50% 40%;opacity:.3;display:block}
 .hs .hero.tall{padding:132px 0}
 .hs .card.pic{padding:0;overflow:hidden}
-.hs .card.pic>img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.hs .card.pic>img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
 .hs .card.pic>div{padding:28px 32px 30px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
 .hs .dates{margin:48px 0 0;padding:0;border-top:1px solid var(--hair)}
 .hs .dates>div{display:grid;grid-template-columns:minmax(200px,.8fr) 2fr;gap:8px 40px;padding:26px 0;border-bottom:1px solid var(--hair)}
