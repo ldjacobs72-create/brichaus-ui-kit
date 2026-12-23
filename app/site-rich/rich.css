@@ -5,10 +5,12 @@
 .c-section:has(.hs),.c-section:has(.hs) :is(.c-row,.c-column,.c-custom-code,.inner){padding:0!important;margin-top:0!important;margin-bottom:0!important}
 .hs{--navy:#1B2B44;--gold:#B6915E;--ink:#1A1A1B;--muted:#52525B;--light:#FDFCFB;--warm:#F4F1EE;--hair:#E7E4E1;font-family:'Karla',-apple-system,'Segoe UI',sans-serif;font-size:17px;line-height:1.65;color:var(--ink);-webkit-font-smoothing:antialiased}
 .hs *,.hs *::before,.hs *::after{box-sizing:border-box}
-.hs section{--bg:var(--light);background:var(--bg);box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax);padding:88px 0}
+.hs section{--bg:var(--light);background:var(--bg);margin-inline:calc(50% - 50vw);padding:88px calc(50vw - 50%)}
 .hs section.warm{--bg:var(--warm)}
 .hs section.navy{--bg:var(--navy);color:#FDFCFB}
-.hs .w{max-width:1180px;margin:0 auto;padding:0 20px}
+.hs .w{max-width:1170px;margin:0 auto}
+.c-section:has(.hs){overflow-x:clip}
+@media (max-width:1210px){.hs .w{padding:0 20px}}
 .hs h1,.hs h2,.hs h3{font-family:'Cormorant',Georgia,serif;font-weight:600;color:var(--ink);margin:0;text-wrap:balance}
 .hs h1{font-size:clamp(42px,6.2vw,72px);line-height:1.06;max-width:15ch}
 .hs h2{font-size:clamp(36px,5.4vw,64px);line-height:1.08;max-width:19ch}
@@ -67,7 +69,7 @@
 .hs .steps{margin:28px 0 0;padding:0;list-style:none}
 .hs .steps li{padding:13px 0;border-bottom:1px solid var(--hair)}
 .hs .split img.face{height:auto;aspect-ratio:4/5;object-position:50% 20%;max-width:420px}
-@media (max-width:860px){.hs .hero.tall{padding:88px 0}.hs .dates>div{grid-template-columns:1fr}.hs .card.pic>div{padding:24px}.hs section{padding:64px 0}.hs .split{grid-template-columns:1fr;gap:40px}.hs .split img{height:300px}.hs .card{padding:28px 24px}}
+@media (max-width:860px){.hs .hero.tall{padding:88px 0}.hs .dates>div{grid-template-columns:1fr}.hs .card.pic>div{padding:24px}.hs section{padding-block:64px}.hs .split{grid-template-columns:1fr;gap:40px}.hs .split img{height:300px}.hs .card{padding:28px 24px}}
 @media (max-width:480px){.hs .btn{width:100%}}
 @media (prefers-reduced-motion:reduce){.hs .btn{transition:none}}
 /* Page heroes: one photo at 30% over navy, white text (spec section 4). Replaces any builder background. */
