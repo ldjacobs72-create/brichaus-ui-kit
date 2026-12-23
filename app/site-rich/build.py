@@ -81,7 +81,7 @@ page('pm','section-uibmWGHcqE',
   ('What if I want to sell later?','We already know the rents, the leases and the condition. Our <a class="lk" style="padding:0;min-height:0" href="/brokerage-advisory">brokerage and advisory work</a> picks up from there.'))))
 
 page('residential','section-EKmnXwjczC',
- sec('light',split(head('Who decides what','You keep the decisions. We do the work.','The management agreement sets the line between the two, including the amount we can spend on a repair without asking.'),APT)+cards(
+ sec('light',split(head('Who decides what','You keep the decisions. We do the work.','The management agreement sets the line between the two, including the amount we can spend on a repair without asking.'),OFFICE)+cards(
   card('What you decide','The approval limit itself, any repair above it, larger improvements, and whether to hold or sell.'),
   card('What we handle','Marketing, screening, leases, rent, routine repairs, inspections, notices, records and your monthly statement.'),cls='two')),
  sec('warm',head('Common questions','Before you hand over the keys')+qa(
