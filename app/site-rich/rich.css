@@ -1,0 +1,87 @@
+/* brichaus.com photo sections and fuller content (app/site-rich). Same look as hoa.brichaus.com.
+   Only styles .hs blocks and the page heroes named below; the site shell and native GHL sections are untouched.
+   Tokens mirror brichaus-brand-spec v2.23; the master spec wins. */
+/* GHL wrappers: these blocks set their own spacing, so clear the builder defaults */
+.c-section:has(.hs),.c-section:has(.hs) :is(.c-row,.c-column,.c-custom-code,.inner){padding:0!important;margin-top:0!important;margin-bottom:0!important}
+.hs{--navy:#1B2B44;--gold:#B6915E;--ink:#1A1A1B;--muted:#52525B;--light:#FDFCFB;--warm:#F4F1EE;--hair:#E7E4E1;font-family:'Karla',-apple-system,'Segoe UI',sans-serif;font-size:17px;line-height:1.65;color:var(--ink);-webkit-font-smoothing:antialiased}
+.hs *,.hs *::before,.hs *::after{box-sizing:border-box}
+.hs section{--bg:var(--light);background:var(--bg);box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax);padding:88px 0}
+.hs section.warm{--bg:var(--warm)}
+.hs section.navy{--bg:var(--navy);color:#FDFCFB}
+.hs .w{max-width:1180px;margin:0 auto;padding:0 20px}
+.hs h1,.hs h2,.hs h3{font-family:'Cormorant',Georgia,serif;font-weight:600;color:var(--ink);margin:0;text-wrap:balance}
+.hs h1{font-size:clamp(42px,6.2vw,72px);line-height:1.06;max-width:15ch}
+.hs h2{font-size:clamp(36px,5.4vw,64px);line-height:1.08;max-width:19ch}
+.hs h3{font-size:30px;line-height:1.2}
+.hs .navy h1,.hs .navy h2,.hs .navy h3{color:#fff}
+.hs p{margin:20px 0 0;max-width:62ch}
+.hs h1+p{font-size:19px}
+.hs .navy p{color:#fff}
+.hs .eb{margin:0 0 20px;font-weight:600;font-size:13px;line-height:1.3;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.hs .eb::before{content:"";display:block;width:32px;height:2px;background:var(--gold);margin-bottom:18px}
+.hs .navy .eb{color:var(--gold)}
+.hs .acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hs .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 26px;border-radius:3px;font-weight:600;font-size:16px;line-height:1.3;text-align:center;text-decoration:none;border:1px solid var(--navy);color:var(--navy);transition:background .2s,color .2s}
+.hs .btn:hover{background:var(--navy);color:#fff}
+.hs .navy .btn{border-color:rgba(253,252,251,.6);color:#fff}
+.hs .navy .btn:hover{background:#fff;color:var(--navy)}
+.hs .btn.gold,.hs .navy .btn.gold{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.hs .btn.gold:hover,.hs .navy .btn.gold:hover{background:#fff;border-color:#fff;color:var(--navy)}
+.hs :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.hs .cards{display:grid;gap:24px;margin:48px 0 0;padding:0;list-style:none;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.hs .cards.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.hs .cards.one{max-width:640px}
+.hs .card{background:#fff;border:1px solid var(--hair);border-radius:5px;padding:34px 32px;display:flex;flex-direction:column;align-items:flex-start}
+.hs .card p{color:var(--muted);margin:12px 0 0}
+.hs .num{font-size:14px;font-weight:600;letter-spacing:.1em;color:var(--muted);margin-bottom:14px}
+.hs .lk{display:inline-flex;align-items:center;min-height:44px;margin-top:auto;padding-top:14px;font-weight:600;color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:6px}
+.hs .lk:hover{text-decoration-color:var(--navy)}
+.hs .split{display:grid;gap:56px;grid-template-columns:1.1fr .9fr;align-items:center}
+.hs .split.top{align-items:start}
+.hs .split img{width:100%;height:480px;object-fit:cover;border-radius:5px;display:block}
+.hs .status{border-left:2px solid var(--gold);padding-left:18px;font-weight:600}
+.hs .fine{font-size:15px;color:var(--muted)}
+.hs .navy .fine{color:#fff}
+.hs .formbox{background:#fff;border-radius:5px;padding:12px}
+.hs .formbox iframe{width:100%;border:0;display:block}
+.hs .hero{position:relative;isolation:isolate}
+.hs .hero .bg{position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);overflow:hidden}
+.hs .hero .bg img,.hs .hero .bg video{width:100%;height:100%;object-fit:cover;object-position:50% 40%;opacity:.3;display:block}
+.hs .hero .eb{color:#fff}
+.hs .hero.tall{padding:132px 0}
+.hs .card.pic{padding:0;overflow:hidden}
+.hs .card.pic>img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+.hs .card.pic>div{padding:28px 32px 30px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.hs .dates{margin:48px 0 0;padding:0;border-top:1px solid var(--hair)}
+.hs .dates>div{display:grid;grid-template-columns:minmax(200px,.8fr) 2fr;gap:8px 40px;padding:26px 0;border-bottom:1px solid var(--hair)}
+.hs .dates dt{font-weight:600}
+.hs .dates dd{margin:0;max-width:62ch;color:var(--muted)}
+.hs .dates dd b{display:block;color:var(--ink);font-weight:600}
+.hs .qa{margin:40px 0 0;border-top:1px solid var(--hair);max-width:860px}
+.hs .qa details{border-bottom:1px solid var(--hair)}
+.hs .qa summary{display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:44px;padding:20px 0;cursor:pointer;font-weight:600;font-size:18px;line-height:1.4;list-style:none}
+.hs .qa summary::-webkit-details-marker{display:none}
+.hs .qa summary::after{content:"+";font-size:24px;line-height:1;color:var(--navy);flex:none}
+.hs .qa details[open] summary::after{content:"\2212"}
+.hs .qa details p{margin:0 0 24px;color:var(--muted)}
+.hs .steps{margin:28px 0 0;padding:0;list-style:none}
+.hs .steps li{padding:13px 0;border-bottom:1px solid var(--hair)}
+.hs .split img.face{height:auto;aspect-ratio:4/5;object-position:50% 20%;max-width:420px}
+@media (max-width:860px){.hs .hero.tall{padding:88px 0}.hs .dates>div{grid-template-columns:1fr}.hs .card.pic>div{padding:24px}.hs section{padding:64px 0}.hs .split{grid-template-columns:1fr;gap:40px}.hs .split img{height:300px}.hs .card{padding:28px 24px}}
+@media (max-width:480px){.hs .btn{width:100%}}
+@media (prefers-reduced-motion:reduce){.hs .btn{transition:none}}
+/* Page heroes: one photo at 30% over navy, white text (spec section 4). Replaces any builder background. */
+#section-hero-market-vision,#section-market-hero,#section-advisory-hero,#section-OC87RoMCOA,#section-residential-hero,#section-CeLvlLL9bU,#section-dxokeMYUBY,#section-rk2TkSN9Hf,#section-xyNDU4v8l7,#section-brand-introduction,#section-6MDxGrI_Fy{background-color:#1B2B44!important;background-size:cover!important;background-position:50% 40%!important;background-repeat:no-repeat!important;background-attachment:scroll!important}
+:is(#section-hero-market-vision,#section-market-hero,#section-advisory-hero,#section-OC87RoMCOA,#section-residential-hero,#section-CeLvlLL9bU,#section-dxokeMYUBY,#section-rk2TkSN9Hf,#section-xyNDU4v8l7,#section-brand-introduction,#section-6MDxGrI_Fy) .c-paragraph :is(p,span,strong,em){color:#fff!important}
+#section-hero-market-vision{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_1920/u_https://files.leadconnectorhq.com/file/6a61a00303e461bae0fa3b73/los-angeles-photos.png")!important} /* markets */
+#section-market-hero{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_1920/u_https://files.leadconnectorhq.com/file/6b0471cf8b5100b36aafacbf/16501ventura.jpg")!important} /* valley */
+#section-advisory-hero{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_1920/u_https://files.leadconnectorhq.com/file/6b0f31c5d58dea3435eb4e73/d728b5c8-8676-41ca-89d2-ed005a4102e8.jpeg")!important} /* brokerage */
+#section-OC87RoMCOA{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_1920/u_https://files.leadconnectorhq.com/file/6a3977f821502f4c61f65a2a/apartment-buildings.png")!important} /* property management */
+#section-residential-hero{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_1920/u_https://files.leadconnectorhq.com/file/6a3977f821502f4c61f65a2a/apartment-buildings.png")!important} /* residential */
+#section-CeLvlLL9bU{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_1920/u_https://files.leadconnectorhq.com/file/6a3977f821502f4c61f65a2a/apartment-buildings.png")!important} /* hoa management */
+#section-dxokeMYUBY{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_1920/u_https://files.leadconnectorhq.com/file/6b0ca1473abd6588553b0b10/hoa-board-resources-blog-cover.png")!important} /* full service */
+#section-rk2TkSN9Hf{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_1920/u_https://files.leadconnectorhq.com/file/6b0345e9306ac2375188e71b/budget-report-blog.jpg")!important} /* accounting */
+#section-xyNDU4v8l7{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_1920/u_https://files.leadconnectorhq.com/file/6b00a13017b3903898b42183/0001-8012426533441296710.jpg")!important} /* changing companies */
+#section-brand-introduction{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_1920/u_https://files.leadconnectorhq.com/file/6b0471cf8b5100b36aafacbf/16501ventura.jpg")!important} /* about */
+#section-6MDxGrI_Fy{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_1920/u_https://files.leadconnectorhq.com/file/6b0471cf8b5100b36aafacbf/16501ventura.jpg")!important} /* contact */
+@media (max-width:640px){#section-hero-market-vision{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_900/u_https://files.leadconnectorhq.com/file/6a61a00303e461bae0fa3b73/los-angeles-photos.png")!important}#section-market-hero{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_900/u_https://files.leadconnectorhq.com/file/6b0471cf8b5100b36aafacbf/16501ventura.jpg")!important}#section-advisory-hero{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_900/u_https://files.leadconnectorhq.com/file/6b0f31c5d58dea3435eb4e73/d728b5c8-8676-41ca-89d2-ed005a4102e8.jpeg")!important}#section-OC87RoMCOA{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_900/u_https://files.leadconnectorhq.com/file/6a3977f821502f4c61f65a2a/apartment-buildings.png")!important}#section-residential-hero{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_900/u_https://files.leadconnectorhq.com/file/6a3977f821502f4c61f65a2a/apartment-buildings.png")!important}#section-CeLvlLL9bU{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_900/u_https://files.leadconnectorhq.com/file/6a3977f821502f4c61f65a2a/apartment-buildings.png")!important}#section-dxokeMYUBY{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_900/u_https://files.leadconnectorhq.com/file/6b0ca1473abd6588553b0b10/hoa-board-resources-blog-cover.png")!important}#section-rk2TkSN9Hf{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_900/u_https://files.leadconnectorhq.com/file/6b0345e9306ac2375188e71b/budget-report-blog.jpg")!important}#section-xyNDU4v8l7{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_900/u_https://files.leadconnectorhq.com/file/6b00a13017b3903898b42183/0001-8012426533441296710.jpg")!important}#section-brand-introduction{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_900/u_https://files.leadconnectorhq.com/file/6b0471cf8b5100b36aafacbf/16501ventura.jpg")!important}#section-6MDxGrI_Fy{background-image:linear-gradient(rgba(27,43,68,.7),rgba(27,43,68,.7)),url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_900/u_https://files.leadconnectorhq.com/file/6b0471cf8b5100b36aafacbf/16501ventura.jpg")!important}}
