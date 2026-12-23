@@ -61,6 +61,7 @@
 .hs .hero{position:relative;isolation:isolate}
 .hs .hero .bg{position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);overflow:hidden}
 .hs .hero .bg img,.hs .hero .bg video{width:100%;height:100%;object-fit:cover;object-position:50% 40%;opacity:.3;display:block}
+.hs .hero .eb{color:#fff}
 .hs .hero.tall{padding:132px 0}
 .hs .card.pic{padding:0;overflow:hidden}
 .hs .card.pic>img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
