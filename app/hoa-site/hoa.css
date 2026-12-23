@@ -5,13 +5,13 @@
 .c-section:has(.hs,.bh-shell),.c-section:has(.hs,.bh-shell) :is(.c-row,.c-column,.c-custom-code){padding:0!important;margin:0!important}
 .c-section:has(.bh-shell){background:#1B2B44!important}
 .c-section:has(.bh-header){position:relative;z-index:1000}
-.bh-header .bar{height:172px}
+/* Header: small logo with the name beside it, as on brichaus.com, until the horizontal logo exists (LJ, 22 Dec 2026). Footer keeps the stacked logo. */
 .bh-logo.stack{display:block;width:120px;height:133px;min-height:0;overflow:hidden;position:relative;flex:none}
 .bh-logo.stack img{position:absolute;width:182.3px;height:182.3px;max-width:none;left:-31px;top:-22.1px}
 .bh-header .bh-btn,.bh-shell .bh-btn{text-transform:none;letter-spacing:.01em;font-size:15px;border-radius:3px;white-space:nowrap}
 .bh-top{white-space:nowrap;font-size:15px}
 .bh-shell .bh-btn:hover{background:#fff;border-color:#fff;color:#1B2B44}
-@media (max-width:1023px){.bh-header .bar{height:172px}.bh-logo img{width:182.3px;height:182.3px}.bh-nav{inset:172px 0 0 0}.bh-header .bh-btn{font-size:16px}.bh-drawer-extra a{text-transform:none;letter-spacing:.01em;font-size:16px;border-radius:3px}}
+@media (max-width:1023px){.bh-header .bh-btn{font-size:16px}.bh-drawer-extra a{text-transform:none;letter-spacing:.01em;font-size:16px;border-radius:3px}}
 .bh-footer .cols.hoa{grid-template-columns:1.6fr 1fr 1fr}
 @media (max-width:860px){.bh-footer .cols.hoa{grid-template-columns:1fr}}
 .bh-footer .cols.hoa h2{font-size:12px}
