@@ -40,12 +40,17 @@
       // Set src on the video itself: calling load() would ignore preload="none" and fetch all eight at once.
       var pick = function () {
         if (started) return;
-        if (phone.matches) video.src = tallSrc;
-        else if (video.hasAttribute('src')) video.src = wideSrc;
+        var src = video.getAttribute('src');
+        if (phone.matches) { if (src !== tallSrc) video.src = tallSrc; }
+        else if (src && src !== wideSrc) video.src = wideSrc;
       };
       pick();
-      // A tab opened in the background can run this before it has its real width, so follow changes until play.
+      // A page the browser is not drawing yet (a background tab) can report the wrong width here, and its
+      // change event can be skipped. Check again when the page has loaded, is resized or is first shown.
       phone.addEventListener('change', pick);
+      window.addEventListener('load', pick);
+      window.addEventListener('resize', pick);
+      document.addEventListener('visibilitychange', pick);
       // The card keeps its wide poster until the owner presses play, so the list stays short.
       video.addEventListener('play', function () {
         started = true;
