@@ -3838,6 +3838,9 @@
     // from the pipeline (failed call, non-2xx, or a 200 without a usable
     // feeCalcResponse) goes to the "unavailable" step instead of a number.
     var finish = function (webhookResult) {
+      // Every fee is held until the broker approves it; the pipeline then sends
+      // feeStatus instead of a rate.
+      if (webhookResult && webhookResult.feeStatus === 'awaiting-approval') { showFeeReview(); return; }
       var rate = webhookResult ? parseFloat(webhookResult.feeCalcResponse) : NaN;
       if (!isFinite(rate) || rate <= 0) {
         console.error('[brichaus-assessment] No computed fee in pipeline response — showing unavailable step.', webhookResult);
@@ -3854,6 +3857,17 @@
     var showUnavailable = function () {
       stopLoading();
       showStep('unavailable');
+    };
+
+    // Reuses the "unavailable" step with review wording and no Try Again.
+    var showFeeReview = function () {
+      var retry = root.querySelector('#unavailable-retry');
+      var panel = retry.parentNode;
+      panel.querySelector('h2').textContent = 'Your fee is being reviewed';
+      panel.querySelector('p').textContent = 'We have your answers for this property. A California licensed real estate broker reviews each management fee before we send it. We\u2019ll email you when yours is ready.';
+      retry.classList.add('hidden');
+      root.querySelector('#unavailable-book').textContent = 'Schedule a Conversation';
+      showUnavailable();
     };
 
     if (!CONFIG.WEBHOOK_URL) {
