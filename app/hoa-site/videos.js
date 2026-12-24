@@ -35,7 +35,7 @@
       // The card keeps its wide poster until the owner presses play, so the list stays short.
       video.addEventListener('play', function () {
         video.style.aspectRatio = '9/16';
-        video.scrollIntoView({ block: 'center', behavior: 'smooth' });
+        video.scrollIntoView({ block: 'center' });
       }, { once: true });
     }
     video.addEventListener('play', function () {
