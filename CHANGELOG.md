@@ -3,6 +3,8 @@
 One line per release. GHL embeds reference these tags.
 
 ## Unreleased
+- intake-v2: when the pipeline returns `feeStatus: 'awaiting-approval'`, show "Your fee is being reviewed" instead of the unavailable message. Every fee is now held for broker approval.
+- proposal.html: management fee percentage shows two decimals (was one).
 
 ## v1.4.0 (brand v1.0)
 - core.js tokens moved to brand v1.0 (Navy & Gold): Karla body font (Cormorant loaded for headings), accent #B6915E with navy text on gold, navy #1B2B44 replaces slate/charcoal, warm background #FDFCFB, ink #1A1A1B, muted #52525B, hairline #E7E4E1. Danger stays #9C3F2C as an approved exception to the rust-only-in-logo rule.

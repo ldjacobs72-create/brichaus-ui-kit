@@ -1586,7 +1586,7 @@
       // grossMonthly isn't stored directly — back it out from the two
       // numbers that are (monthlyFee = grossMonthly * feeRate).
       var grossMonthly = feeRate > 0 ? monthlyFee / feeRate : null;
-      heroFee.innerHTML = feePct.toFixed(1) + '<span class="revenue-hero__total">%</span>';
+      heroFee.innerHTML = feePct.toFixed(2) + '<span class="revenue-hero__total">%</span>';
       heroFeeSub.innerHTML = 'estimated monthly fee &middot; <span class="revenue-hero__total">' + currency(monthlyFee) + '/mo</span>' +
         (grossMonthly !== null ? ' on ' + currency(grossMonthly) + ' gross monthly rent' : '');
     } else {
