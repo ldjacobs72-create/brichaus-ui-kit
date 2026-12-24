@@ -5,13 +5,13 @@
   var phone = window.matchMedia('(max-width: 767px)');
   // data-captions name -> GHL Media Storage id of the 1080x1920 cut. A video that is not listed stays wide.
   var tall = {
-    'getting-started': '6b2d78bb6ba147edf94993da',
-    'trouble-signing-in': '6b2d78bb6ba147edf94993d9',
-    'report-a-common-area-problem': '6b2d78bbaa436869efd3339a',
-    'check-your-balance': '6b2d78c268321c455a718614',
-    'make-a-one-time-payment': '6b2d78bb68321c455a718528',
-    'add-a-bank-account-or-card': '6b2d78bb0d9ed86d4b083fd4',
-    'set-up-change-or-stop-auto-pay': '6b2d78c46ba147edf949949b',
+    'getting-started': '6b2d8c616ba147edf94b51a8',
+    'trouble-signing-in': '6b2d8c5b39728eea04830ae1',
+    'report-a-common-area-problem': '6b2d8c612af8f74da2f94426',
+    'check-your-balance': '6b2d8c627a4d749673a74fd6',
+    'make-a-one-time-payment': '6b2d8c627a4d749673a74fe2',
+    'add-a-bank-account-or-card': '6b2d8c76aa436869efd4f2a2',
+    'set-up-change-or-stop-auto-pay': '6b2d8c7668321c455a7341d1',
     'find-your-documents': '6b2d78bb49195ed203d3ee51'
   };
   var videos = Array.prototype.slice.call(document.querySelectorAll('.hs video[data-captions]'));
