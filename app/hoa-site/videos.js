@@ -2,7 +2,7 @@
 // Captions live beside this file in captions/<data-captions>.vtt. The tall cuts share the wide cuts' timing.
 (function () {
   var base = document.currentScript.src.replace(/[^/]*$/, '') + 'captions/';
-  var phone = window.matchMedia('(max-width: 767px)').matches;
+  var phone = window.matchMedia('(max-width: 767px)');
   // data-captions name -> GHL Media Storage id of the 1080x1920 cut. A video that is not listed stays wide.
   var tall = {
     'getting-started': '6b2d78bb6ba147edf94993da',
@@ -32,12 +32,24 @@
         video.appendChild(track);
       })
       .catch(function (e) { console.warn(e); });
-    var id = phone && tall[video.dataset.captions];
+    var id = tall[video.dataset.captions];
     if (id) {
+      var wideSrc = video.querySelector('source').src;
+      var tallSrc = 'https://files.leadconnectorhq.com/file/' + id + '/owner-portal-' + video.dataset.captions + '-phone.mp4';
+      var started = false;
       // Set src on the video itself: calling load() would ignore preload="none" and fetch all eight at once.
-      video.src = 'https://files.leadconnectorhq.com/file/' + id + '/owner-portal-' + video.dataset.captions + '-phone.mp4';
+      var pick = function () {
+        if (started) return;
+        if (phone.matches) video.src = tallSrc;
+        else if (video.hasAttribute('src')) video.src = wideSrc;
+      };
+      pick();
+      // A tab opened in the background can run this before it has its real width, so follow changes until play.
+      phone.addEventListener('change', pick);
       // The card keeps its wide poster until the owner presses play, so the list stays short.
       video.addEventListener('play', function () {
+        started = true;
+        if (video.getAttribute('src') !== tallSrc) return;
         video.style.aspectRatio = '9/16';
         video.scrollIntoView({ block: 'center' });
       }, { once: true });
