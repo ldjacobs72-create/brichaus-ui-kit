@@ -16,6 +16,10 @@
   };
   var videos = Array.prototype.slice.call(document.querySelectorAll('.hs video[data-captions]'));
   videos.forEach(function (video) {
+    // Each card can be linked to directly, for example /videos#check-your-balance.
+    var card = video.closest('li') || video;
+    card.id = video.dataset.captions;
+    card.style.scrollMarginTop = '24px';
     // A track must be same-origin unless the video itself is loaded with CORS, so pass it as a blob.
     fetch(base + video.dataset.captions + '.vtt')
       .then(function (r) { if (!r.ok) throw new Error('captions ' + r.status); return r.blob(); })
@@ -42,4 +46,16 @@
       videos.forEach(function (other) { if (other !== video) other.pause(); });
     });
   });
+  // The cards get their ids after the browser has looked for the link's target, so go there now, and once more
+  // when images and fonts have settled, unless the owner has started scrolling.
+  function goToLinked() {
+    var target = videos.filter(function (video) { return '#' + video.dataset.captions === location.hash; })[0];
+    if (target) (target.closest('li') || target).scrollIntoView({ block: 'start' });
+  }
+  var moved = false;
+  ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (type) {
+    window.addEventListener(type, function () { moved = true; }, { once: true, passive: true });
+  });
+  goToLinked();
+  window.addEventListener('load', function () { if (!moved) goToLinked(); });
 })();
