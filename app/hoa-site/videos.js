@@ -8,7 +8,7 @@
     'getting-started': '6b2d8c616ba147edf94b51a8',
     'trouble-signing-in': '6b2d8c5b39728eea04830ae1',
     'report-a-common-area-problem': '6b2d8c612af8f74da2f94426',
-    'check-your-balance': '6b2d8c627a4d749673a74fd6',
+    'check-your-balance': '6b2dcd730d9ed86d4b0eedfe',
     'make-a-one-time-payment': '6b2d8c627a4d749673a74fe2',
     'add-a-bank-account-or-card': '6b2d8c76aa436869efd4f2a2',
     'set-up-change-or-stop-auto-pay': '6b2d8c7668321c455a7341d1',
