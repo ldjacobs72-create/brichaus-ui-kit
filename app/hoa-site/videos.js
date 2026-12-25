@@ -12,7 +12,8 @@
     'make-a-one-time-payment': '6b2d8c627a4d749673a74fe2',
     'add-a-bank-account-or-card': '6b2d8c76aa436869efd4f2a2',
     'set-up-change-or-stop-auto-pay': '6b2d8c7668321c455a7341d1',
-    'find-your-documents': '6b2d78bb49195ed203d3ee51'
+    'find-your-documents': '6b2d78bb49195ed203d3ee51',
+    'update-your-personal-information': '6b2dc6c62af8f74da2fdd1a3'
   };
   var videos = Array.prototype.slice.call(document.querySelectorAll('.hs video[data-captions]'));
   videos.forEach(function (video) {
@@ -37,7 +38,7 @@
       var wideSrc = video.querySelector('source').src;
       var tallSrc = 'https://files.leadconnectorhq.com/file/' + id + '/owner-portal-' + video.dataset.captions + '-phone.mp4';
       var started = false;
-      // Set src on the video itself: calling load() would ignore preload="none" and fetch all eight at once.
+      // Set src on the video itself: calling load() would ignore preload="none" and fetch them all at once.
       var pick = function () {
         if (started) return;
         var src = video.getAttribute('src');
